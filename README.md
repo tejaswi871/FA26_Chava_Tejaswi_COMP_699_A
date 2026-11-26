@@ -51,3 +51,12 @@ Run `python src/run_week3_evidence.py` from the repository root to recreate the 
 
 - [Preliminary evidence report](docs/step_2/week_3/preliminary_evidence.pdf)
 - [Editable report](docs/step_2/week_3/preliminary_evidence.md)
+
+## Step 3 ranking analysis
+
+Per-job comparisons, keyword-negative audits and hybrid-weight sensitivity use the frozen Week 2 rankings. Semantic-only scoring leads on the benchmark. Independent recomputation passed 17 consistency checks; Python execution and regression tests remain pending.
+
+Run `python src/run_step3_incremental.py` to regenerate the tables and `python -m unittest discover -s src -p 'test_step3_incremental.py' -v` to run the regression tests.
+
+- [Consolidated progress](docs/step_3/consolidated_progress.md)
+- [Validation evidence](results/step_3/independent_validation.csv)
