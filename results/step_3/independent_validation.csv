@@ -1,0 +1,18 @@
+check,status
+row count,PASS
+unique keys,PASS
+J1 lexical integrity,PASS
+J1 semantic integrity,PASS
+J1 hybrid integrity,PASS
+J1 hybrid top3,PASS
+J2 lexical integrity,PASS
+J2 semantic integrity,PASS
+J2 hybrid integrity,PASS
+J2 hybrid top3,PASS
+J3 lexical integrity,PASS
+J3 semantic integrity,PASS
+J3 hybrid integrity,PASS
+J3 hybrid top3,PASS
+ranking_comparison_by_job.csv,PASS
+keyword_negative_audit.csv,PASS
+hybrid_weight_sensitivity.csv,PASS
