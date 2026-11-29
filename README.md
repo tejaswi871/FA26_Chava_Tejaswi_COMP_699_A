@@ -60,3 +60,7 @@ Run `python src/run_step3_incremental.py` to regenerate the tables and `python -
 
 - [Consolidated progress](docs/step_3/consolidated_progress.md)
 - [Validation evidence](results/step_3/independent_validation.csv)
+
+### Validation execution review
+
+The existing analysis and six regression test methods were reviewed against the committed ranking inputs and reference tables. Python execution remains pending; the previous 17 independent checks are not Python test results. Run the regression suite before regenerating the reference tables. See [validation execution review](docs/step_3/validation_execution_review.md) for the procedure and limitations.
