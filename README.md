@@ -64,3 +64,7 @@ Run `python src/run_step3_incremental.py` to regenerate the tables and `python -
 ### Validation execution review
 
 The existing analysis and six regression test methods were reviewed against the committed ranking inputs and reference tables. Python execution remains pending; the previous 17 independent checks are not Python test results. Run the regression suite before regenerating the reference tables. See [validation execution review](docs/step_3/validation_execution_review.md) for the procedure and limitations.
+
+### Expanded benchmark design
+
+The proposed extension covers three additional job families and 18 synthetic candidates, with separate development and evaluation scenarios. Dataset construction and scoring remain pending. See [benchmark design](docs/step_3/expanded_benchmark_design.md) and [repository update summary](docs/step_3/repository_update_summary.md).
