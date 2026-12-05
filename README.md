@@ -68,3 +68,7 @@ The existing analysis and six regression test methods were reviewed against the 
 ### Expanded benchmark design
 
 The proposed extension covers three additional job families and 18 synthetic candidates, with separate development and evaluation scenarios. Dataset construction and scoring remain pending. See [benchmark design](docs/step_3/expanded_benchmark_design.md) and [repository update summary](docs/step_3/repository_update_summary.md).
+
+## Expanded benchmark construction
+
+The expanded benchmark now contains three new job descriptions, 18 fictional resumes and 54 relevance judgments with rationales. Complete pair coverage, unique judgments, valid grades and scenario coverage were checked. The initial evaluation protocol and input fingerprints are recorded in `data/step_3_expanded/manifest.json`. Labels remain author-assigned; independent review and ranking execution are pending. Original inputs, model settings and results remain unchanged.
