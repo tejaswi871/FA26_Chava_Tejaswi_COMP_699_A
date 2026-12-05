@@ -1,0 +1,53 @@
+{
+  "status": "frozen_for_initial_scoring",
+  "label_review": "author-assigned; independent review pending",
+  "jobs": 3,
+  "resumes": 18,
+  "pairs": 54,
+  "grade_counts": {
+    "0": 42,
+    "1": 6,
+    "2": 6
+  },
+  "files": {
+    "jobs.csv": {
+      "sha256": "fe13c4852a1aa125022755dfca248620e8c34e94571241c39a82ff74e521d5dd",
+      "git_blob": "8797af322ca930fd36e0edebfc21f505fa586355"
+    },
+    "resumes.csv": {
+      "sha256": "cd70fd1facaed79df41dc9b69b5b8cd06c404c7931cc01abf85eacae6e3f9532",
+      "git_blob": "b5d91d062ce4ee9bfa44ab23f99c8e0824fdc76e"
+    },
+    "scenarios.csv": {
+      "sha256": "90af4f4a346e17c044bc86a35078ea1614e2a055aa6833d06e6ac41864ef3b01",
+      "git_blob": "68bef4fabdb6df46bc5a28d7b1eff71927b20775"
+    },
+    "relevance_labels.csv": {
+      "sha256": "e60b779394cd4eaee07800d30abb3a9ea62764a62d8b114b12e165c9e01674a4",
+      "git_blob": "1c1870a7182d843504f0699f94345099d5fef84b"
+    }
+  },
+  "protocol": {
+    "development": "data/week_2",
+    "evaluation": "data/step_3_expanded",
+    "methods": [
+      "TF-IDF",
+      "pretrained MiniLM",
+      "equal-weight hybrid"
+    ],
+    "hybrid_weights": [
+      0.5,
+      0.5
+    ],
+    "primary_k": 3,
+    "secondary_k": [
+      1,
+      5
+    ],
+    "tie_break": "resume_id ascending",
+    "metrics": "original precision and graded NDCG; macro and per-job",
+    "lexical_fit": "evaluation candidate collection only",
+    "tuning": "development only; no tuning on expanded scores",
+    "execution": "pending"
+  }
+}
