@@ -1,0 +1,19 @@
+Command: python -m unittest discover -s src -p 'test_step3*.py' -v
+test_frozen_inputs ... ok
+test_hybrid ... ok
+test_lexical ... ok
+test_metrics ... ok
+test_tie ... ok
+test_dcg ... ok
+test_duplicate ... ok
+test_invalid_rank ... ok
+test_label_mismatch ... ok
+test_missing_candidate ... ok
+test_reproduction ... ok
+Ran 11 tests in 0.011s
+OK
+
+Command: python src/run_step3_incremental.py
+Saved three exploratory tables; 50:50 rankings agree with Week 2.
+
+Execution used the repository ZIP. Expanded lexical scoring was independently repeated using load_inputs, lexical_scores, ranking, precision_at_k and ndcg_at_k; all nine cutoff records agree with lexical_metrics.csv. MiniLM inference was not executed.
